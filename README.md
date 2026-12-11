@@ -2,6 +2,8 @@
 
 **Project case study:** [Technical write-up by Thanuka Ellepola](https://thanukaellepola.com/en/blog/job-hunter-autonomous-rag-agent) · [Professional portfolio](https://thanukaellepola.com/en)
 
+**Portfolio case study:** [Job-Hunter by Thanuka Ellepola](https://thanukaellepola.com/en/projects/ai-job-hunter)
+
 > **Transforming the Job Search from Manual Labor to Autonomous Intelligence.**
 
 Job Hunter AI is a high-performance, production-grade recruitment engine that automates the entire career lifecycle—from identifying high-value opportunities to intelligently submitting context-aware applications. Unlike simple scrapers, it uses a **Hybrid RAG (Retrieval-Augmented Generation) Architecture** to synthesize answers from your actual career history, portfolios, and codebases.
