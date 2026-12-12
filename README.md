@@ -2,7 +2,7 @@
 
 **Project case study:** [Technical write-up by Thanuka Ellepola](https://thanukaellepola.com/en/blog/job-hunter-autonomous-rag-agent) · [Professional portfolio](https://thanukaellepola.com/en)
 
-**Portfolio case study:** [Job-Hunter by Thanuka Ellepola](https://thanukaellepola.com/en/projects/ai-job-hunter)
+**Portfolio case study:** [Job-Hunter by Thanuka Ellepola](https://thanukaellepola.com/en/projects/ai-job-hunter) · [AI engineering portfolio](https://thanukaellepola.com/en/ai-engineer)
 
 > **Transforming the Job Search from Manual Labor to Autonomous Intelligence.**
 
